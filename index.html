@@ -1,0 +1,1117 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- 반응형 뷰포트  -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 데스크탑 뷰포트  +60 -->
+    <!-- <meta name="viewport" content="width=1230" /> -->
+    <meta
+      name="description"
+      content="하이원리조트 | 강원 정선의 청정 자연 속에서 호텔·콘도, 스키, 워터월드, 골프를 함께 누리는 사계절 복합 리조트."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="high1" />
+    <meta property="og:url" content="http://ibsky9115.dothome.co.kr/high1/" />
+    <meta
+      property="og:image"
+      content="http://ibsky9115.dothome.co.kr/high1/images/og-image.png"
+    />
+    <meta
+      property="og:description"
+      content="하이원리조트 | 강원 정선의 청정 자연 속에서 호텔·콘도, 스키, 워터월드, 골프를 함께 누리는 사계절 복합 리조트."
+    />
+    <title>하이원리조트</title>
+    <link rel="icon" href="images/favicon.png" />
+    <link rel="apple-touch-icon-precomposed" href="images/favicon.png" />
+    <link rel="stylesheet" href="css/jquery-ui.min.css" />
+    <link rel="stylesheet" href="css/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="css/common.css?v=<?php echo time(); ?>" />
+    <link rel="stylesheet" href="css/main.css?v=<?php echo time(); ?>" />
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/jquery-ui.min.js"></script>
+    <script src="js/swiper-bundle.min.js"></script>
+    <script src="js/ui-common.js?v=<?php echo time(); ?>"></script>
+  </head>
+  <body>
+    <div id="skip-navi">
+      <a href="#container">본문바로가기</a>
+    </div>
+    <div id="wrap">
+      <!-- 인트로영상 -->
+      <div class="intro-video">
+        <video src="video/intro-video.mp4" autoplay muted playsinline></video>
+        <button type="button" class="intro-close-btn">
+          <span class="blind">인트로 영상 닫기</span>
+        </button>
+      </div>
+      <!-- 홈 시작 -->
+      <header id="header" class="fixed">
+        <div class="top">
+          <div class="inner">
+            <h1 class="logo">
+              <a href="index.html">
+                <img src="images/high1-logo-w.png" alt="하이원리조트" />
+              </a>
+            </h1>
+            <div class="util-wrap">
+              <ul class="util">
+                <li>
+                  <a href="login.html">로그인</a>
+                </li>
+                <li>
+                  <a href="#">회원가입</a>
+                </li>
+                <li>
+                  <a href="#">멤버십</a>
+                </li>
+              </ul>
+              <div class="lang-wrap">
+                <button type="button" class="lang-btn">KOR</button>
+                <ul class="lang">
+                  <li>
+                    <a href="#">ENG</a>
+                  </li>
+                  <li>
+                    <a href="#">CHN</a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <button class="open-btn" type="button">
+              <span class="blind">메뉴열기</span>
+              <i></i>
+              <i></i>
+              <i></i>
+            </button>
+          </div>
+        </div>
+        <nav class="gnb-wrap">
+          <div class="inner">
+            <ul class="gnb">
+              <li>
+                <a href="#">하이원</a>
+                <div class="depth2-wrap">
+                  <div class="inner">
+                    <span class="depth2-tit">하이원</span>
+                    <ul class="depth2 high1">
+                      <li class="depth2-item">
+                        <a href="#">브랜드이야기</a>
+                      </li>
+                      <li class="depth2-item">
+                        <a href="#">하이원갤러리</a>
+                      </li>
+                      <li class="depth2-item">
+                        <a href="#">하이원 소식</a>
+                        <ul class="depth3">
+                          <li><a href="notice.html">공지</a></li>
+                          <li><a href="#">뉴스</a></li>
+                        </ul>
+                      </li>
+                      <li class="depth2-item">
+                        <a href="#">브랜드마켓</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <a href="#">객실·시설</a>
+                <div class="depth2-wrap">
+                  <div class="inner">
+                    <span class="depth2-tit">객실 · 시설</span>
+                    <ul class="depth2 parlor">
+                      <li class="depth2-item">
+                        <a href="room.html">객실</a>
+                      </li>
+                      <li class="depth2-item">
+                        <a href="wellness.html">웰니스센터</a>
+                        <ul class="depth3">
+                          <li><a href="wellness.html">밸런스 케어존</a></li>
+                          <li><a href="#">네이처 힐링존</a></li>
+                        </ul>
+                      </li>
+                      <li class="depth2-item">
+                        <a href="#">다이닝</a>
+                      </li>
+                      <li class="depth2-item">
+                        <a href="#">부대시설</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <a href="#">즐길거리</a>
+                <div class="depth2-wrap">
+                  <div class="inner">
+                    <span class="depth2-tit">즐길거리</span>
+                    <ul class="depth2 enjoy">
+                      <li class="depth2-item">
+                        <a href="#">공연/행사</a>
+                        <ul class="depth3">
+                          <li><a href="#">공연/행사</a></li>
+                        </ul>
+                      </li>
+                      <li class="depth2-item">
+                        <a href="#">하늘길 트레킹</a>
+                      </li>
+                      <li class="depth2-item">
+                        <a href="#">지역여행</a>
+                        <ul class="depth3">
+                          <li><a href="#">추천 테마 자유여행</a></li>
+                          <li><a href="#">정태영삼</a></li>
+                          <li><a href="#">지역맛집</a></li>
+                          <li><a href="#">지역홍보</a></li>
+                          <li><a href="#">출자회사</a></li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <a href="#">패키지·프로모션</a>
+                <div class="depth2-wrap">
+                  <div class="inner">
+                    <span class="depth2-tit">패키지 · 프로모션</span>
+                    <ul class="depth2 package">
+                      <li class="depth2-item">
+                        <a href="#">패키지</a>
+                      </li>
+                      <li class="depth2-item">
+                        <a href="#">프로모션</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <a href="#">고객센터</a>
+                <div class="depth2-wrap">
+                  <div class="inner">
+                    <span class="depth2-tit">고객센터</span>
+                    <ul class="depth2 change1">
+                      <li class="depth2-item">
+                        <a href="#">고객만족센터</a>
+                        <ul class="depth3">
+                          <li><a href="#">고객만족센터</a></li>
+                          <li><a href="#">소비자중심경영</a></li>
+                          <li><a href="#">고객서비스현장</a></li>
+                        </ul>
+                      </li>
+                      <li class="depth2-item">
+                        <a href="#">고객의 소리</a>
+                        <ul class="depth3">
+                          <li><a href="#">고객의 소리 및 분실물 신고</a></li>
+                          <li><a href="#">고객제안 우수 게시판</a></li>
+                          <li><a href="#">고객칭찬 게시판</a></li>
+                        </ul>
+                      </li>
+                      <li class="depth2-item">
+                        <a href="#">고객혜택</a>
+                        <ul class="depth3">
+                          <li><a href="#">리조트카드</a></li>
+                          <li><a href="#">하이원포인트</a></li>
+                          <li><a href="#">지역사용제도 안내</a></li>
+                        </ul>
+                      </li>
+                      <li class="depth2-item down">
+                        <a href="#">유실물 찾기</a>
+                      </li>
+                      <li class="depth2-item down">
+                        <a href="#">친절한 FAQ</a>
+                      </li>
+                      <li class="depth2-item down">
+                        <a href="#">PPL/광고/단체행사</a>
+                      </li>
+                      <li class="depth2-item down">
+                        <a href="#">개인정보열람청구</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <a href="#">이용안내</a>
+                <div class="depth2-wrap">
+                  <div class="inner">
+                    <span class="depth2-tit">이용안내</span>
+                    <ul class="depth2 change2">
+                      <li class="depth2-item">
+                        <a href="#">오시는 길</a>
+                        <ul class="depth3">
+                          <li><a href="#">자가용</a></li>
+                          <li><a href="#">하이원 스키버스</a></li>
+                          <li><a href="#">리조트 순환셔틀</a></li>
+                          <li><a href="#">대중교통 이용안내</a></li>
+                          <li><a href="#">전기차 충전소</a></li>
+                          <li><a href="#">하이원 주차장 현황</a></li>
+                        </ul>
+                      </li>
+                      <li class="depth2-item">
+                        <a href="#">이용약관</a>
+                        <ul class="depth3">
+                          <li><a href="#">하이원 하계시설물 이용약관</a></li>
+                          <li><a href="#">상품권 이용약관</a></li>
+                        </ul>
+                      </li>
+                      <li class="depth2-item">
+                        <a href="#">상품권 이용안내</a>
+                        <ul class="depth3">
+                          <li><a href="#">이용안내</a></li>
+                        </ul>
+                      </li>
+                      <li class="depth2-item down">
+                        <a href="discount.html">요금/할인안내</a>
+                      </li>
+                      <li class="depth2-item down">
+                        <a href="#">전화번호 안내</a>
+                      </li>
+                      <li class="depth2-item down">
+                        <a href="#">하이원 날씨정보</a>
+                      </li>
+                      <li class="depth2-item down">
+                        <a href="#">보유시설개방현황</a>
+                      </li>
+                      <li class="depth2-item down">
+                        <a href="#">멤버십 이용안내</a>
+                      </li>
+                      <li class="depth2-item down">
+                        <a href="#">하이원포인트 상점검색</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </nav>
+        <div class="m-wrap">
+          <button class="close-btn" type="button">
+            <span class="blind">메뉴닫기</span>
+          </button>
+          <div class="m-lang">
+            <div class="inner">
+              <a href="index.html" class="m-logo">
+                <img src="images/high1-logo.png" alt="하이원리조트" />
+              </a>
+              <button type="button" class="m-lang-btn">KOR</button>
+              <ul class="m-lang-list">
+                <li><a href="#">ENG</a></li>
+                <li><a href="#">CHN</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="scroll">
+            <div class="m-login">
+              <a href="login.html" class="login">로그인 해주세요</a>
+              <p>로그인을 하시고 더 많은 혜택과 서비스를 경험하세요.</p>
+              <a href="#" class="join">회원가입</a>
+            </div>
+            <ul class="m-menu">
+              <li><a href="#">멤버십</a></li>
+            </ul>
+            <nav class="m-gnb-wrap">
+              <ul class="m-gnb">
+                <li>
+                  <a href="#">하이원</a>
+                  <div class="depth2-wrap">
+                    <ul class="depth2">
+                      <li class="depth2-item">
+                        <a href="#">브랜드이야기</a>
+                      </li>
+                      <li class="depth2-item">
+                        <a href="#">하이원갤러리</a>
+                      </li>
+                      <li class="depth2-item depth3-2">
+                        <a href="#">하이원 소식</a>
+                        <ul class="depth3">
+                          <li><a href="notice.html">공지</a></li>
+                          <li><a href="#">뉴스</a></li>
+                        </ul>
+                      </li>
+                      <li class="depth2-item">
+                        <a href="#">브랜드마켓</a>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                <li>
+                  <a href="#">객실·시설</a>
+                  <div class="depth2-wrap">
+                    <ul class="depth2">
+                      <li class="depth2-item">
+                        <a href="room.html">객실</a>
+                      </li>
+                      <li class="depth2-item depth3-2">
+                        <a href="wellness.html">웰니스센터</a>
+                        <ul class="depth3">
+                          <li><a href="wellness.html">밸런스 케어존</a></li>
+                          <li><a href="#">네이처 힐링존</a></li>
+                        </ul>
+                      </li>
+                      <li class="depth2-item">
+                        <a href="#">다이닝</a>
+                      </li>
+                      <li class="depth2-item">
+                        <a href="#">부대시설</a>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                <li>
+                  <a href="#">즐길거리</a>
+                  <div class="depth2-wrap">
+                    <ul class="depth2">
+                      <li class="depth2-item depth3-1">
+                        <a href="#">공연/행사</a>
+                        <ul class="depth3">
+                          <li><a href="#">공연/행사</a></li>
+                        </ul>
+                      </li>
+                      <li class="depth2-item">
+                        <a href="#">하늘길 트레킹</a>
+                      </li>
+                      <li class="depth2-item depth3-5">
+                        <a href="#">지역여행</a>
+                        <ul class="depth3">
+                          <li><a href="#">추천 테마 자유여행</a></li>
+                          <li><a href="#">정태영삼</a></li>
+                          <li><a href="#">지역맛집</a></li>
+                          <li><a href="#">지역홍보</a></li>
+                          <li><a href="#">출자회사</a></li>
+                        </ul>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                <li>
+                  <a href="#">패키지·프로모션</a>
+                  <div class="depth2-wrap">
+                    <ul class="depth2">
+                      <li class="depth2-item">
+                        <a href="#">패키지</a>
+                      </li>
+                      <li class="depth2-item">
+                        <a href="#">프로모션</a>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                <li>
+                  <a href="#">고객센터</a>
+                  <div class="depth2-wrap">
+                    <ul class="depth2 change1">
+                      <li class="depth2-item depth3-3">
+                        <a href="#">고객만족센터</a>
+                        <ul class="depth3">
+                          <li><a href="#">고객만족센터</a></li>
+                          <li><a href="#">소비자중심경영</a></li>
+                          <li><a href="#">고객서비스현장</a></li>
+                        </ul>
+                      </li>
+                      <li class="depth2-item depth3-3">
+                        <a href="#">고객의 소리</a>
+                        <ul class="depth3">
+                          <li>
+                            <a href="#">고객의 소리 및 분실물 신고</a>
+                          </li>
+                          <li><a href="#">고객제안 우수 게시판</a></li>
+                          <li><a href="#">고객칭찬 게시판</a></li>
+                        </ul>
+                      </li>
+                      <li class="depth2-item depth3-3">
+                        <a href="#">고객혜택</a>
+                        <ul class="depth3">
+                          <li><a href="#">리조트카드</a></li>
+                          <li><a href="#">하이원포인트</a></li>
+                          <li><a href="#">지역사용제도 안내</a></li>
+                        </ul>
+                      </li>
+                      <li class="depth2-item down">
+                        <a href="#">유실물 찾기</a>
+                      </li>
+                      <li class="depth2-item down">
+                        <a href="#">친절한 FAQ</a>
+                      </li>
+                      <li class="depth2-item down">
+                        <a href="#">PPL/광고/단체행사</a>
+                      </li>
+                      <li class="depth2-item down">
+                        <a href="#">개인정보열람청구</a>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+                <li>
+                  <a href="#">이용안내</a>
+                  <div class="depth2-wrap">
+                    <ul class="depth2 change2">
+                      <li class="depth2-item depth3-6">
+                        <a href="#">오시는 길</a>
+                        <ul class="depth3">
+                          <li><a href="#">자가용</a></li>
+                          <li><a href="#">하이원 스키버스</a></li>
+                          <li><a href="#">리조트 순환셔틀</a></li>
+                          <li><a href="#">대중교통 이용안내</a></li>
+                          <li><a href="#">전기차 충전소</a></li>
+                          <li><a href="#">하이원 주차장 현황</a></li>
+                        </ul>
+                      </li>
+                      <li class="depth2-item depth3-2">
+                        <a href="#">이용약관</a>
+                        <ul class="depth3">
+                          <li><a href="#">하이원 하계시설물 이용약관</a></li>
+                          <li><a href="#">상품권 이용약관</a></li>
+                        </ul>
+                      </li>
+                      <li class="depth2-item depth3-1">
+                        <a href="#">상품권 이용안내</a>
+                        <ul class="depth3">
+                          <li><a href="#">이용안내</a></li>
+                        </ul>
+                      </li>
+                      <li class="depth2-item down">
+                        <a href="discount.html">요금/할인안내</a>
+                      </li>
+                      <li class="depth2-item down">
+                        <a href="#">전화번호 안내</a>
+                      </li>
+                      <li class="depth2-item down">
+                        <a href="#">하이원 날씨정보</a>
+                      </li>
+                      <li class="depth2-item down">
+                        <a href="#">보유시설개방현황</a>
+                      </li>
+                      <li class="depth2-item down">
+                        <a href="#">멤버십 이용안내</a>
+                      </li>
+                      <li class="depth2-item down">
+                        <a href="#">하이원포인트 상점검색</a>
+                      </li>
+                    </ul>
+                  </div>
+                </li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </header>
+      <main id="container">
+        <div class="main-visual">
+          <video src="video/high1.mp4" autoplay loop muted playsinline></video>
+          <div class="visual-weather">
+            <span class="weather-icon"></span>
+            <div class="weather-info">
+              <span class="weather-place">강원 정선 날씨</span>
+              <strong class="weather-temp">--℃</strong>
+              <span class="weather-date">날씨 불러오는 중</span>
+            </div>
+          </div>
+          <div class="visual-reserve">
+            <form class="reserve-form" action="실제예약페이지주소" method="get">
+              <fieldset>
+                <legend class="blind">객실 예약 검색</legend>
+                <div class="reserve-list">
+                  <div class="reserve-item hotel">
+                    <span class="reserve-tit">호텔/콘도</span>
+                    <button type="button" class="reserve-btn hotel-btn">
+                      <span class="value">하이원 그랜드호텔(메인타워)</span>
+                    </button>
+                    <input
+                      type="hidden"
+                      class="hotel-value"
+                      name="hotel"
+                      value="grand-main"
+                    />
+                    <div class="option-list hotel-list">
+                      <button type="button" data-value="grand-main">
+                        그랜드호텔(메인타워)
+                      </button>
+                      <button type="button" data-value="grand-convention">
+                        그랜드호텔(컨벤션타워)
+                      </button>
+                      <button type="button" data-value="palace">
+                        팰리스호텔
+                      </button>
+                      <button type="button" data-value="mountain">
+                        마운틴콘도
+                      </button>
+                      <button type="button" data-value="valley">
+                        밸리콘도
+                      </button>
+                      <button type="button" data-value="hill">힐콘도</button>
+                    </div>
+                  </div>
+                  <div class="reserve-item date">
+                    <span class="reserve-tit">체크인/체크아웃</span>
+                    <button type="button" class="reserve-btn date-btn">
+                      <span class="value">예약 날짜 선택</span>
+                    </button>
+                    <input
+                      type="hidden"
+                      class="checkin-value"
+                      name="checkin"
+                      value=""
+                    />
+                    <input
+                      type="hidden"
+                      class="checkout-value"
+                      name="checkout"
+                      value=""
+                    />
+                    <div class="calendar">
+                      <div class="calendar-head">
+                        <button type="button" class="calendar-prev">
+                          <span class="blind">이전 달</span>
+                        </button>
+                        <strong class="calendar-title"></strong>
+                        <button type="button" class="calendar-next">
+                          <span class="blind">다음 달</span>
+                        </button>
+                      </div>
+                      <ul class="calendar-week">
+                        <li>일</li>
+                        <li>월</li>
+                        <li>화</li>
+                        <li>수</li>
+                        <li>목</li>
+                        <li>금</li>
+                        <li>토</li>
+                      </ul>
+                      <div class="calendar-days"></div>
+                      <div class="calendar-check">
+                        <span class="checkin">체크인</span>
+                        <span>-</span>
+                        <span class="checkout">체크아웃</span>
+                      </div>
+                      <button type="button" class="select-btn">
+                        선택 완료
+                      </button>
+                    </div>
+                  </div>
+                  <div class="count-list">
+                    <div
+                      class="reserve-item count room"
+                      data-min="1"
+                      data-max="999"
+                    >
+                      <span class="reserve-tit">객실</span>
+                      <div class="count-box">
+                        <span class="number">1</span>
+                        <div class="count-arrow">
+                          <button type="button" class="count-up">
+                            <span class="blind">객실 증가</span>
+                          </button>
+                          <button type="button" class="count-down">
+                            <span class="blind">객실 감소</span>
+                          </button>
+                        </div>
+                      </div>
+                      <input
+                        type="hidden"
+                        class="count-value"
+                        name="room"
+                        value="1"
+                      />
+                    </div>
+                    <div
+                      class="reserve-item count adult"
+                      data-min="1"
+                      data-max="999"
+                    >
+                      <span class="reserve-tit">성인</span>
+                      <div class="count-box">
+                        <span class="number">2</span>
+                        <div class="count-arrow">
+                          <button type="button" class="count-up">
+                            <span class="blind">성인 증가</span>
+                          </button>
+                          <button type="button" class="count-down">
+                            <span class="blind">성인 감소</span>
+                          </button>
+                        </div>
+                      </div>
+                      <input
+                        type="hidden"
+                        class="count-value"
+                        name="adult"
+                        value="2"
+                      />
+                    </div>
+                    <div
+                      class="reserve-item count child"
+                      data-min="0"
+                      data-max="999"
+                    >
+                      <span class="reserve-tit">어린이</span>
+                      <div class="count-box">
+                        <span class="number">0</span>
+                        <div class="count-arrow">
+                          <button type="button" class="count-up">
+                            <span class="blind">어린이 증가</span>
+                          </button>
+                          <button type="button" class="count-down">
+                            <span class="blind">어린이 감소</span>
+                          </button>
+                        </div>
+                      </div>
+                      <input
+                        type="hidden"
+                        class="count-value"
+                        name="child"
+                        value="0"
+                      />
+                    </div>
+                  </div>
+                  <button type="submit" class="search-btn">SEARCH</button>
+                </div>
+              </fieldset>
+            </form>
+          </div>
+        </div>
+        <!-- 하이원 리조트  -->
+        <div class="main-card">
+          <div class="inner">
+            <span>특급 호텔에서의 완벽한 휴식</span>
+            <h2>하이원 리조트</h2>
+            <ul class="card-list">
+              <li class="on">
+                <a href="#">
+                  <div class="txt-wrap water">
+                    <span>신나는 물의 세상</span>
+                    <h3>WATER WORLD</h3>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <div class="txt-wrap ski">
+                    <span>하늘을 달리다! 하이원스키</span>
+                    <h3>SKI</h3>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <div class="txt-wrap golf">
+                    <span>가장 높은 곳에서 더 멀리~ 구름위의 굿샷!</span>
+                    <h3>GOLF</h3>
+                  </div>
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <div class="txt-wrap casino">
+                    <span>특별한 게임문화를 선도하는</span>
+                    <h3>CASINO</h3>
+                  </div>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <!-- 패키지&프로모션 -->
+        <div class="main-tab">
+          <div class="inner">
+            <div class="tab-wrap">
+              <div class="tit-wrap">
+                <span>믿고가는 하이원! 실속까지 잡자!</span>
+                <h2>패키지&프로모션</h2>
+              </div>
+            </div>
+            <ul class="tab-menu">
+              <li class="active"><button type="button">전체</button></li>
+              <li><button type="button">호텔ㆍ콘도</button></li>
+              <li><button type="button">워터월드</button></li>
+              <li><button type="button">스키</button></li>
+              <li><button type="button">골프</button></li>
+              <li><button type="button">레저</button></li>
+            </ul>
+            <div class="tab-content">
+              <div class="tab-panel active all">
+                <ul>
+                  <li class="package1">
+                    <span class="img-wrap"></span>
+                    <div class="txt-wrap">
+                      <a href="#">
+                        <span>호텔 · 콘도</span>
+                        <h3>대~한민국!!! 승리의 함성 패키지</h3>
+                        <p>국가대표팀 응원하고 레이트체크아웃의 혜택까지~</p>
+                      </a>
+                      <span>2026-06-11~2026-06-25</span>
+                    </div>
+                  </li>
+                  <li class="package2">
+                    <span class="img-wrap"></span>
+                    <div class="txt-wrap">
+                      <a href="#">
+                        <span>호텔 · 콘도, 워터월드</span>
+                        <h3>여름시즌 워터월드 패키지</h3>
+                        <p>HOT! 여름 COOL~한 워터를 즐겨라</p>
+                      </a>
+                      <span>2026-07-01~2026-08-31</span>
+                    </div>
+                  </li>
+                  <li class="package3">
+                    <span class="img-wrap"></span>
+                    <div class="txt-wrap">
+                      <a href="#">
+                        <span>호텔 · 콘도, 워터월드</span>
+                        <h3>하이원x배럴 워터월드 패키지</h3>
+                        <p>하이원 워터월드 재 오픈 기념 선착순~!!!!!!</p>
+                      </a>
+                      <span class="date-dark">2026-04-24~2026-06-30</span>
+                    </div>
+                  </li>
+                  <li class="package4">
+                    <span class="img-wrap"></span>
+                    <div class="txt-wrap">
+                      <a href="#">
+                        <span>호텔 · 콘도, 워터월드</span>
+                        <h3>하이원x하우하우 워터월드 패키지</h3>
+                        <p>워터월드에서 하이하우랑 놀자~!!!</p>
+                      </a>
+                      <span class="date-dark">2026-04-01~2026-09-30</span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+              <div class="tab-panel hotel">
+                <ul>
+                  <li class="package1">
+                    <span class="img-wrap"></span>
+                    <div class="txt-wrap">
+                      <a href="#">
+                        <span>호텔 · 콘도</span>
+                        <h3>대~한민국!!! 승리의 함성 패키지</h3>
+                        <p>국가대표팀 응원하고 레이트체크아웃의 혜택까지~</p>
+                      </a>
+                      <span>2026-06-11~2026-06-25</span>
+                    </div>
+                  </li>
+                  <li class="package2">
+                    <span class="img-wrap"></span>
+                    <div class="txt-wrap">
+                      <a href="#">
+                        <span>호텔 · 콘도, 워터월드</span>
+                        <h3>여름시즌 워터월드 패키지</h3>
+                        <p>HOT! 여름 COOL~한 워터를 즐겨라</p>
+                      </a>
+                      <span>2026-07-01~2026-08-31</span>
+                    </div>
+                  </li>
+                  <li class="package3">
+                    <span class="img-wrap"></span>
+                    <div class="txt-wrap">
+                      <a href="#">
+                        <span>호텔 · 콘도, 워터월드</span>
+                        <h3>하이원x배럴 워터월드 패키지</h3>
+                        <p>하이원 워터월드 재 오픈 기념 선착순~!!!!!!</p>
+                      </a>
+                      <span class="date-dark">2026-04-24~2026-06-30</span>
+                    </div>
+                  </li>
+                  <li class="package4">
+                    <span class="img-wrap"></span>
+                    <div class="txt-wrap">
+                      <a href="#">
+                        <span>호텔 · 콘도, 워터월드</span>
+                        <h3>하이원x하우하우 워터월드 패키지</h3>
+                        <p>워터월드에서 하이하우랑 놀자~!!!</p>
+                      </a>
+                      <span class="date-dark">2026-04-01~2026-09-30</span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+              <div class="tab-panel water">
+                <ul>
+                  <li class="package2">
+                    <span class="img-wrap"></span>
+                    <div class="txt-wrap">
+                      <a href="#">
+                        <span>호텔 · 콘도, 워터월드</span>
+                        <h3>여름시즌 워터월드 패키지</h3>
+                        <p>HOT! 여름 COOL~한 워터를 즐겨라</p>
+                      </a>
+                      <span>2026-07-01~2026-08-31</span>
+                    </div>
+                  </li>
+                  <li class="package3">
+                    <span class="img-wrap"></span>
+                    <div class="txt-wrap">
+                      <a href="#">
+                        <span>호텔 · 콘도, 워터월드</span>
+                        <h3>하이원x배럴 워터월드 패키지</h3>
+                        <p>하이원 워터월드 재 오픈 기념 선착순~!!!!!!</p>
+                      </a>
+                      <span class="date-dark">2026-04-24~2026-06-30</span>
+                    </div>
+                  </li>
+                  <li class="package4">
+                    <span class="img-wrap"></span>
+                    <div class="txt-wrap">
+                      <a href="#">
+                        <span>호텔 · 콘도, 워터월드</span>
+                        <h3>하이원x하우하우 워터월드 패키지</h3>
+                        <p>워터월드에서 하이하우랑 놀자~!!!</p>
+                      </a>
+                      <span class="date-dark">2026-04-01~2026-09-30</span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+              <div class="tab-panel ski">
+                <ul>
+                  <li class="package5">
+                    <span class="img-wrap"></span>
+                    <div class="txt-wrap">
+                      <a href="#">
+                        <span>스키</span>
+                        <h3>본격적인 스키시즌 호텔패키지로 떠나보자</h3>
+                        <p>리프트할인에 고급레스토랑에서 식사까지</p>
+                      </a>
+                      <span>2025-11-29~2026-02-25</span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+              <div class="tab-panel golf">
+                <ul>
+                  <li class="package6">
+                    <span class="img-wrap"></span>
+                    <div class="txt-wrap">
+                      <a href="#">
+                        <span>골프</span>
+                        <h3>가장 높은 곳에서 더 멀리!</h3>
+                        <p>하이원CC 골프 패키지</p>
+                      </a>
+                      <span>2026-04-01~2026-09-30</span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+              <div class="tab-panel leisure">
+                <ul>
+                  <li class="package7">
+                    <span class="img-wrap"></span>
+                    <div class="txt-wrap">
+                      <a href="#">
+                        <span>레저</span>
+                        <h3>객실을 예약하면 케이블카와 상품권 따라온다~</h3>
+                        <p>
+                          객실가격으로 케이블카에 정선아리랑 상품권까지~ 모두다
+                          드립니다.
+                        </p>
+                      </a>
+                      <span>2026-09-01~2026-11-30</span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="more-wrap">
+              <a href="#">
+                <span>더보기</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- 공지사항, 하이원 갤러리 -->
+        <div class="main-link">
+          <div class="inner">
+            <ul class="link-list">
+              <li>
+                <span
+                  >하이원리조트의 새로운 소식을 가장 먼저 알려드립니다.</span
+                >
+                <h2>공지사항</h2>
+                <a href="notice.html">더보기</a>
+              </li>
+              <li class="gallery">
+                <span>하이원리조트에서만 볼 수 있는 아름다운 풍경</span>
+                <h2>하이원 갤러리</h2>
+                <a href="#">더보기</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </main>
+      <!-- 퀵메뉴 -->
+      <div class="main-quick on">
+        <a href="reserve.html" class="quick-reserve">
+          <span>바로<br />예약</span>
+        </a>
+        <div class="quick-wrap">
+          <ul class="quick-menu">
+            <li>
+              <a href="discount.html" class="discount">
+                <span class="quick-icon"></span>
+                <span class="quick-tit">요금할인</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="traffic">
+                <span class="quick-icon"></span>
+                <span class="quick-tit">교통수단</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="membership">
+                <span class="quick-icon"></span>
+                <span class="quick-tit">멤버십</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="jeongtae">
+                <span class="quick-icon"></span>
+                <span class="quick-tit">정태영삼</span>
+              </a>
+            </li>
+          </ul>
+          <button type="button" class="quick-arrow">
+            <span class="blind">퀵메뉴 접기</span>
+          </button>
+        </div>
+      </div>
+      <footer id="footer">
+        <div class="top">
+          <div class="inner">
+            <ul class="sns">
+              <li>
+                <a href="#">
+                  <img src="images/sns-naverblog.svg" alt="블로그" />
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <img src="images/sns-face.svg" alt="페이스북" />
+                </a>
+              </li>
+              <li>
+                <a href="#">
+                  <img src="images/sns-youtube.svg" alt="유튜브" />
+                </a>
+              </li>
+              <li>
+                <a href="#" class="kakao">
+                  <img src="images/sns-kakaostory.svg" alt="카카오스토리" />
+                </a>
+              </li>
+              <li>
+                <a href="#" class="insta">
+                  <img src="images/sns-instagram.svg" alt="인스타그램" />
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="middle">
+          <div class="inner">
+            <h2 class="logo">
+              <a href="index.html">
+                <img src="images/high1-logo.png" alt="하이원리조트" />
+              </a>
+            </h2>
+            <div class="menu-wrap">
+              <ul class="footer-menu1">
+                <li><a href="#">회사소개</a></li>
+                <li><a href="#">인재채용</a></li>
+                <li><a href="#">이용약관</a></li>
+                <li><a href="#">저작권 보호</a></li>
+                <li><a href="#">이메일 무단수집 거부</a></li>
+                <li><a href="#">PPL/광고문의</a></li>
+              </ul>
+              <ul class="footer-menu2">
+                <li><a href="#">개인정보처리방침</a></li>
+                <li><a href="#">전자입찰/공급업체 포털</a></li>
+                <li><a href="#">개인위치정보처리방침</a></li>
+                <li><a href="#">위치기반서비스 이용약관</a></li>
+                <li>
+                  <a href="#">고정형·이동형 영상정보 처리기기 운영방침</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="bottom">
+          <div class="inner">
+            <div class="info">
+              <div class="address">
+                <address>
+                  <p>
+                    하이원 그랜드호텔 : 강원특별자치도 정선군 사북읍 하이원길
+                    265
+                  </p>
+                  <p>
+                    하이원 팰리스호텔 : 강원특별자치도 정선군 고한읍 고한7길 399
+                  </p>
+                  <p>대표번호 : 1588-7789 ㅣ 메일 : webmaster@high1.com</p>
+                </address>
+              </div>
+              <div class="company">
+                <p>사업자등록번호 : 225-81-10770 ㅣ 대표이사 : 이삼걸</p>
+                <p>
+                  신고현황 : 통신판매업 신고 제2021-강원정선-0079호,
+                  제2006-00011호
+                </p>
+                <p>통신판매업 신고기관명 : 강원특별자치도 정선군청</p>
+              </div>
+            </div>
+            <div class="icon-wrap">
+              <ul class="icon-list">
+                <li class="icon">
+                  <img src="images/foot-icon1.svg" alt="인증마크1" />
+                </li>
+                <li class="icon">
+                  <img src="images/foot-icon2.svg" alt="인증마크2" />
+                </li>
+                <li class="icon">
+                  <img src="images/foot-icon3.svg" alt="인증마크3" />
+                </li>
+                <li class="cmark">
+                  <img src="images/foot-cmark1.svg" alt="인증마크4" />
+                </li>
+                <li class="cmark">
+                  <img src="images/foot-cmark2.svg" alt="인증마크5" />
+                </li>
+                <li class="cmark">
+                  <img src="images/foot-cmark3.svg" alt="인증마크6" />
+                </li>
+                <li class="cmark">
+                  <img src="images/foot-cmark4.svg" alt="인증마크7" />
+                </li>
+              </ul>
+              <div class="btn-wrap">
+                <a href="#" class="footer-btn">주요 사업장간 거리</a>
+                <div class="family-site">
+                  <button type="button" class="family-btn">
+                    패밀리 사이트
+                  </button>
+                  <ul class="family-list">
+                    <li><a href="#">사회공헌위원회</a></li>
+                    <li><a href="#">KLACC</a></li>
+                    <li><a href="#">강원랜드 사회공헌재단</a></li>
+                    <li><a href="#">산림힐링재단</a></li>
+                    <li><a href="#">국민안전포털</a></li>
+                    <li><a href="#">하이원 추추파크</a></li>
+                    <li><a href="#">Klsaberi</a></li>
+                    <li><a href="#">클락켄IC</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="copyright">
+              copyright(c) 2019 by kangwon land, inc. all rights reserved.
+            </div>
+            <a href="#header" class="top-btn">
+              <span class="blind">상단으로 이동</span>
+            </a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
